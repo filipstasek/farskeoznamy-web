@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-28T03:59:58.198Z",
+  "generatedAt": "2026-11-28T21:04:45.182Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "0df30ac6962f9cd7da301e37cd38cf6536510e4570f0de577dd692d0ddcd6ba2",
-      "fingerprint": "4e66aa29eb91e750be8d0253f1895aa6f1b201f899154c05f2fe8e22f76de00b",
-      "changedAt": "2026-11-28T03:59:58.198Z",
+      "textHash": "87c105c86c512940a76db83dccb3382d3ea1a930b98d7e4c1c4b4913ceab104d",
+      "fingerprint": "4f4fa44443faf3ea9ea9c78648cf554d8297038d7008db9bba23b64309de2d0e",
+      "changedAt": "2026-11-28T21:04:45.182Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 22. novembra – 29. novembra 2026 · Rozbaliť celý týždeň · 22 nov nedeľa Nášho Pána J. Krista, · Kráľa neba i zeme Hodová slávnosť · 07:00 Za zdravie a BP pre Samuela Marietu, Romana a Máriu · Kaniansky · 08:45 Lieskovec · Za zdravie a BP pre Ľudmilu · Líška · 09:00 Farská · Za farnosť · Kraus · 19:00 Mládež · + manžel Peter – 30. výr. a za rodičov Mária a Ľudovít a svokrovci Žofia a Július · Dominikán · 23 nov pondelok Sv. Klimenta I., pápeža a mučeníka Ľubovoľná spomienka · 06:30 + Miroslav Mistrík, Zuzana Krpelanová, Štefan a Emília · Kraus · 12:00 + starí rodičia, Paulína a Vendelín, Justína a Rudolf a Margita a Ján · Kaniansky · 18:00 + Ján, Juraj, Mária a Juraj · Líška · 24 nov utorok Sv. Andreja Dung-Laka, kňaza a spol. muč., Spomienka · 06:30 + syn Marián Gondáš – 1. výročie · Kraus · 12",
+      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 29. novembra – 6. decembra 2026 · Rozbaliť celý týždeň · 29 nov nedeľa PRVÁ ADVENTNÁ NEDEĽA ZBIERKA NA CHARITU · 07:00 + rodičia Ján, Veronika, súrodenci Ján, Cecília, Samuel, Mária, František a Štefan · Líška · 08:45 Lieskovec · Za + Milan · Líška · 09:00 Farská · Za farnosť · Kaniansky · 10:30 Za účasti detí · Detská Za Božie požehnanie a dar viery pre Andreja · Kraus · 19:00 Mládež · + Mária a Juraj Mikulčíkovci · Dominikán · 30 nov pondelok Pravidelné časy · rozpis nie je zverejnený · 06:30 · 12:00 · 18:00 · Časy sú pravidelné a môžu sa zmeniť. Celebrant ani úmysel nie sú potvrdení. · 1 dec utorok Pravidelné časy · rozpis nie je zverejnený · 06:30 · 12:00 · 18:00 · Časy sú pravidelné a môžu sa zmeniť. Celebrant ani úmysel nie sú potvrdení. · 2 dec streda Pravidelné časy · rozpis nie je zver",
       "documents": [
         {
           "url": "https://res.cloudinary.com/dmx3wfvko/image/upload/f_auto,q_auto:best,c_limit,w_1440/v1636354841/pews_d58c75c231.png",
@@ -177,9 +177,9 @@
       "ok": true,
       "error": null,
       "title": "Gréckokatolícka farnosť Zvolen -",
-      "textHash": "9f59ed83f6079d8b8aa5b38d5edca89b2b15909b70c1c1379e51abdb84fcd075",
-      "fingerprint": "d59d2cc1d1ac9c8114bd626067273cb4d85d77ebcec9b111a2de85935945ce2b",
-      "changedAt": "2026-11-27T22:08:02.050Z",
+      "textHash": "ae4503da2c56e27464ccf42412867a539a2539e692e98e019ddcfb5eabab273a",
+      "fingerprint": "ef91c43439763d061e24bd1e5bf62c0a832531195c46f4f02fe2ba8cc9cb6d68",
+      "changedAt": "2026-11-28T21:04:45.182Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Gréckokatolícka farnosť Zvolen s filialkou Žiar n. Hronom · Liturgický program – november 2026 · Jurisdikčné územie (okresy): Zvolen, Banská Štiavnica, Krupina, Veľký Krtíš, Žarnovica, Žiar nad Hronom · „Dobrodinec nie je iba o darovaní. Na našich dobrodincov pamätáme v modlitbách a slávených liturgiách a pravidelní darcovia môžu využívať aj bonusy a zľavy u partnerov projektu. Je to naše poďakovanie za ich pravidelnú podporu. Informácie nájdete na webe.“ · „Kliknite si na www.dobrodinec.online , vyberte si svoju farnosť Zvolen a nastavte si pravidelný dar. Niekedy si môžeme povedať: „Čo zmení mojich pár eur?“ Ak sme však mnohí, práve malé pravidelné dary dokážu vytvoriť veľkú pomoc. Každé euro je dôležité. Veľké dielo môže vzniknúť z množstva malých darov. Každé euro sa počíta.“ · „Pravidelný dar, aj malý, pomáha každý mesiac a vytvára stabilnejšie podmienky pre život našej Cirkvi.“ · „",
       "documents": [
@@ -198,6 +198,14 @@
           "hash": "2592f776f1dac227ace53f9f46b0d82d8e7bee277d04b40d49179e70129c85a0",
           "bytes": 2359088,
           "changedAt": "2026-06-12T18:21:56.006Z"
+        },
+        {
+          "url": "https://www.grkatzv.sk/wp-content/uploads/2026/11/image-2.png",
+          "type": "image",
+          "label": "image-2.png",
+          "hash": "04ebf603bfc836e4de993cbc3a438787a58fc1a5ae32236b11f3441a28f68c97",
+          "bytes": 514807,
+          "changedAt": "2026-11-28T21:04:45.182Z"
         },
         {
           "url": "https://www.grkatzv.sk/wp-content/uploads/2026/11/image-1.png",
