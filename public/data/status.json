@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:01:43.939Z",
+  "generatedAt": "2026-11-30T11:54:40.186Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
@@ -85,19 +85,19 @@
       "ok": true,
       "error": null,
       "title": "Rozpis sv. omší a spovedania - Farnosť Zvolen-Západ - Dominikáni Zvolen",
-      "textHash": "4b5cc63f686631f08c86a3ef9c01f5d139c5717bfe670004d18e3150716e2476",
-      "fingerprint": "a1a226a9498f4bc288cbd46a6a1f45275b97b9fc9edb7aeea5f914953056ece9",
-      "changedAt": "2026-11-29T02:19:14.588Z",
+      "textHash": "0c96d00f2e0be940881215004d51d2a39d6a4d389b33d3ac84304173bf2841f2",
+      "fingerprint": "5aaff1df942d44ff7420168c2a637be9633ce071d4f44ea3dc96baaeb0a629e6",
+      "changedAt": "2026-11-30T11:54:40.186Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Advent so svätým Jánom Pavlom II. · Advent nie je iba čakaním na Vianoce. Je to cesta, počas ktorej môžeme každý deň viac otvárať svoje srdce Kristovi. Pozývame vás prežiť tohtoročný Advent v duchovnom sprevádzaní svätého Jána Pavla II. Na každý deň vám ponúkame myšlienku svätého pápeža v náväznosti na...",
+      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Advent so svätým Jánom Pavlom II. · Advent nie je iba čakaním na Vianoce. Je to cesta, počas ktorej môžeme každý deň viac otvárať svoje srdce Kristovi. Pozývame vás prežiť tohtoročný Advent v duchovnom sprevádzaní svätého Jána Pavla II. Na každý deň vám ponúkame myšlienku svätého pápeža v...",
       "documents": [
         {
-          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/11/Krista-Krala.pdf",
+          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/11/1.-adventna.pdf",
           "type": "pdf",
-          "label": "Krista-Krala.pdf",
-          "hash": "f03355299192d3d399fc35e62c0fe8af1bc83e7afcf013fd1fcf90425bd5143d",
-          "bytes": 124018,
-          "changedAt": "2026-11-23T14:58:13.353Z"
+          "label": "1.-adventna.pdf",
+          "hash": "2e6a01793da05baf70ed7b42ab6faf656c72672f95b61b92f7d38886943764c1",
+          "bytes": 121677,
+          "changedAt": "2026-11-30T11:54:40.186Z"
         },
         {
           "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/11/Advent-so-sv.-Janom-Pavlom-II-400x250.png",
