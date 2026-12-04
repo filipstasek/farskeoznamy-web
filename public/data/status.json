@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T19:42:18.660Z",
+  "generatedAt": "2026-12-04T10:21:35.384Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "d086ac73787eb06f89b0c75b9e4c45167bb472b1ddd25d295d04e50a1af080e7",
-      "fingerprint": "7fadf24756ff03b8154ff5964aac7d39d2d0bbf743b42febfa532eb6d1c86cb8",
-      "changedAt": "2026-12-03T19:42:18.660Z",
+      "textHash": "4f09892d88e366983e42aca1c887160b15a1ba9d86c5db734bc9c15cf1e41f67",
+      "fingerprint": "250caf17da32b5ffe7c1b8aa609aff47d1e9c32aabdaad32b7dc99eb3641c709",
+      "changedAt": "2026-12-04T10:21:35.384Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 29. novembra – 6. decembra 2026 · Rozbaliť celý týždeň · 29 nov nedeľa PRVÁ ADVENTNÁ NEDEĽA ZBIERKA NA CHARITU · 07:00 + rodičia Ján, Veronika, súrodenci Ján, Cecília, Samuel, Mária, František a Štefan · Líška · 08:45 Lieskovec · Za + Milan · Líška · 09:00 Farská · Za farnosť · Kaniansky · 10:30 Za účasti detí · Detská Za Božie požehnanie a dar viery pre Andreja · Kraus · 19:00 Mládež · + Mária a Juraj Mikulčíkovci · Dominikán · 30 nov pondelok Sv. Ondreja, apoštola Sviatok · 06:00 Za zdravie , ochranu PM a dary Ducha sv. pre deti a mládež v tomto školskom roku · Líška · 12:00 + rodičia Václav a Helena · Kaniansky · 18:00 + manžel Ján a rodičia z oboch strán · Kraus · 1 dec utorok Utorok po prvej adventnej nedeli · 06:00 + Jozef Lokaj, rodičia a súrodenci z oboch strán · Líška · 12:00 + z rodin",
       "documents": [
