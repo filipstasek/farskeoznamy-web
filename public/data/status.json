@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-05T19:24:16.112Z",
+  "generatedAt": "2026-12-06T01:47:13.935Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "73714ddb16c9fa841b15f44afd1e440d1964eaed4ae4cf623bab6412ad28ff63",
-      "fingerprint": "3e6626d94946daa0263dd1629a1bbeaa9c0f8580f50d0fa9ea63760ac0104307",
-      "changedAt": "2026-12-05T19:24:16.112Z",
+      "textHash": "560a04fd458a849c27f3278d195a88ed5b3f1a1833ae49b98e1b27efe6cbc1a9",
+      "fingerprint": "cf10a8b2bbcfd1e3b7bd89866a85b8afad45c09ab7129767e8420b1dea13ba76",
+      "changedAt": "2026-12-06T01:47:13.935Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 6. decembra – 13. decembra 2026 · Rozbaliť celý týždeň · 6 dec nedeľa DRUHÁ ADVENTNÁ NEDEĽA Prvá nedeľa · 07:00 Za členov ružencového bratstva · Kaniansky · 08:45 Lieskovec · Za + Elena, Juraj, rodičia a st.rodičia · Líška · 09:00 Farská · Za farnosť · Kraus · 10:30 Detská + Paulína a Anton Bendík, rodičia a brat Jozef · Líška · 11:00 Zolná · Na miestny úmysel · Kraus · 19:00 Mládež · + z rodiny Korčokovej a Babiakovej · Dominikán · 7 dec pondelok Sv. Ambróza, biskupa a učiteľa Cirkvi Spomienka · 06:00 + rodiča Mária, Ján a starí rodičia · Líška · 12:00 + krstní rodičia ich deti a vnúčatá · Kaniansky · 18:00 + manžel Pavol a rodičia z oboch strán · Kraus · 8 dec utorok Nepoškvrnené počatie preblahoslavenej · Panny Márie Slávnosť · 06:00 Za zdravie a Božiu pomoc pre Štefana a Evu · Líška · 08:00",
+      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 6. decembra – 13. decembra 2026 · Rozbaliť celý týždeň · 6 dec nedeľa Dnes DRUHÁ ADVENTNÁ NEDEĽA Prvá nedeľa · 07:00 Za členov ružencového bratstva · Kaniansky · 08:45 Lieskovec · Za + Elena, Juraj, rodičia a st.rodičia · Líška · 09:00 Farská · Za farnosť · Kraus · 10:30 Detská + Paulína a Anton Bendík, rodičia a brat Jozef · Líška · 11:00 Zolná · Na miestny úmysel · Kraus · 19:00 Mládež · + z rodiny Korčokovej a Babiakovej · Dominikán · 7 dec pondelok Sv. Ambróza, biskupa a učiteľa Cirkvi Spomienka · 06:00 + rodiča Mária, Ján a starí rodičia · Líška · 12:00 + krstní rodičia ich deti a vnúčatá · Kaniansky · 18:00 + manžel Pavol a rodičia z oboch strán · Kraus · 8 dec utorok Nepoškvrnené počatie preblahoslavenej · Panny Márie Slávnosť · 06:00 Za zdravie a Božiu pomoc pre Štefana a Evu · Líška · ",
       "documents": [
         {
           "url": "https://res.cloudinary.com/dmx3wfvko/image/upload/f_auto,q_auto:best,c_limit,w_1440/v1636354841/pews_d58c75c231.png",
@@ -41,11 +41,11 @@
       "ok": true,
       "error": null,
       "title": "Farnosť Božského srdca Ježišovho – Farské oznamy",
-      "textHash": "c389a8f9f1c05a4059d60d1dde1d42be828dd9c5a10bd0a8b062550001849632",
-      "fingerprint": "2d9cea5608991e8d48c244a01fec7c3215560fd16abd5bd6891fc9014ba62a0a",
-      "changedAt": "2026-11-29T02:19:14.588Z",
+      "textHash": "316abf6da8824983473dd262593fc48b556339c3489646be775efae588f3bbe6",
+      "fingerprint": "306b50cac232e762fd16e11ef19396690321fae6d929d65d593219f7bc0894f3",
+      "changedAt": "2026-12-06T01:47:13.935Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Príležitostné oznamy · Aktuálne farské oznamy · Archív farských oznamov · 1. adventná nedeľa (29. 11. 2026) · Ďalší obsah · Liturgia dňa · Pastierske listy · Správy TkKBS · (roluj ponad správy pre zobrazenie ďalších správ) · Katolícke médiá · Rádio LUMEN · Rádio MÁRIA · Televízia LUX · Katechézy pp. Leva XIV. · Vatikánsky rozhlas · Dnešné vysielanie · Včerajšie vysielanie · 1 · 2 · 3",
+      "excerpt": "Príležitostné oznamy · Aktuálne farské oznamy · Archív farských oznamov · 2. adventná nedeľa (06. 12. 2026) · 1. adventná nedeľa (29. 11. 2026) · Ďalší obsah · Liturgia dňa · Pastierske listy · Správy TkKBS · (roluj ponad správy pre zobrazenie ďalších správ) · Katolícke médiá · Rádio LUMEN · Rádio MÁRIA · Televízia LUX · Katechézy pp. Leva XIV. · Vatikánsky rozhlas · Dnešné vysielanie · Včerajšie vysielanie · 1 · 2 · 3",
       "documents": [
         {
           "url": "https://www.farasekier.sk/userfiles/downloads/bb-250-konferencia-program.pdf",
@@ -62,6 +62,14 @@
           "hash": "79eff7fb699bd6ec208546f1fc0fde3d86be0bb88d3b649d29b934a6629efe54",
           "bytes": 54531,
           "changedAt": "2026-06-12T18:21:56.006Z"
+        },
+        {
+          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/06122026.jpg",
+          "type": "image",
+          "label": "06122026.jpg",
+          "hash": "38b30925c47cec2a565c9cc6a4c31d4baa0bf0f0cad830cddd3226f89892c381",
+          "bytes": 1916518,
+          "changedAt": "2026-12-06T01:47:13.935Z"
         },
         {
           "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/29112026.jpg",
@@ -113,11 +121,11 @@
       "ok": true,
       "error": null,
       "title": "Gréckokatolícka farnosť Zvolen -",
-      "textHash": "83c13ae8457ed83fbabf185a4190a6fca588d14036e14bcaa226b5805eb19efb",
-      "fingerprint": "48b48b89c195766921a5c9c7430fde624d9819023b1359fd669c2f3591fb1c49",
-      "changedAt": "2026-12-03T19:42:18.660Z",
+      "textHash": "237b17af0e11d348462c4e42f0e4282cdbcabd54ec6d01a17945f59cd4eb077a",
+      "fingerprint": "2d8242cc92c584f366c4434950365a295c9eef1cdbd7b4dfa26e470115f2c91b",
+      "changedAt": "2026-12-06T01:47:13.935Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Gréckokatolícka farnosť Zvolen s filialkou Žiar n. Hronom · Liturgický program – november 2026 · Jurisdikčné územie (okresy): Zvolen, Banská Štiavnica, Krupina, Veľký Krtíš, Žarnovica, Žiar nad Hronom · „Dobrodinec nie je iba o darovaní. Na našich dobrodincov pamätáme v modlitbách a slávených liturgiách a pravidelní darcovia môžu využívať aj bonusy a zľavy u partnerov projektu. Je to naše poďakovanie za ich pravidelnú podporu. Informácie nájdete na webe.“ · „Kliknite si na www.dobrodinec.online , vyberte si svoju farnosť Zvolen a nastavte si pravidelný dar. Niekedy si môžeme povedať: „Čo zmení mojich pár eur?“ Ak sme však mnohí, práve malé pravidelné dary dokážu vytvoriť veľkú pomoc. Každé euro je dôležité. Veľké dielo môže vzniknúť z množstva malých darov. Každé euro sa počíta.“ · „Pravidelný dar, aj malý, pomáha každý mesiac a vytvára stabilnejšie podmienky pre život našej Cirkvi.“ · „",
+      "excerpt": "Gréckokatolícka farnosť Zvolen s filialkou Žiar n. Hronom · Liturgický – december 2026 · Jurisdikčné územie (okresy): Zvolen, Banská Štiavnica, Krupina, Veľký Krtíš, Žarnovica, Žiar nad Hronom · „Dobrodinec nie je iba o darovaní. Na našich dobrodincov pamätáme v modlitbách a slávených liturgiách a pravidelní darcovia môžu využívať aj bonusy a zľavy u partnerov projektu. Je to naše poďakovanie za ich pravidelnú podporu. Informácie nájdete na webe.“ · „Kliknite si na www.dobrodinec.online , vyberte si svoju farnosť Zvolen a nastavte si pravidelný dar. Niekedy si môžeme povedať: „Čo zmení mojich pár eur?“ Ak sme však mnohí, práve malé pravidelné dary dokážu vytvoriť veľkú pomoc. Každé euro je dôležité. Veľké dielo môže vzniknúť z množstva malých darov. Každé euro sa počíta.“ · „Pravidelný dar, aj malý, pomáha každý mesiac a vytvára stabilnejšie podmienky pre život našej Cirkvi.“ · „Ďakujeme",
       "documents": [
         {
           "url": "https://www.grkat.sk/wp-content//uploads/2025/10/Mapa-grekokatolicke-farnosti-2024-2.jpg",
