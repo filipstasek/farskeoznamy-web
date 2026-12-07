@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:56:12.772Z",
+  "generatedAt": "2026-12-07T11:46:55.186Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
@@ -94,18 +94,18 @@
       "error": null,
       "title": "Rozpis sv. omší a spovedania - Farnosť Zvolen-Západ - Dominikáni Zvolen",
       "textHash": "0c96d00f2e0be940881215004d51d2a39d6a4d389b33d3ac84304173bf2841f2",
-      "fingerprint": "5aaff1df942d44ff7420168c2a637be9633ce071d4f44ea3dc96baaeb0a629e6",
-      "changedAt": "2026-11-30T11:54:40.186Z",
+      "fingerprint": "8c0f3ad1d0172a1c1d02ba5c16cd0132ca93a32b4f968d2adcb7d32d213a6c0a",
+      "changedAt": "2026-12-07T11:46:55.186Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Advent so svätým Jánom Pavlom II. · Advent nie je iba čakaním na Vianoce. Je to cesta, počas ktorej môžeme každý deň viac otvárať svoje srdce Kristovi. Pozývame vás prežiť tohtoročný Advent v duchovnom sprevádzaní svätého Jána Pavla II. Na každý deň vám ponúkame myšlienku svätého pápeža v...",
       "documents": [
         {
-          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/11/1.-adventna.pdf",
+          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/2.-adventna.pdf",
           "type": "pdf",
-          "label": "1.-adventna.pdf",
-          "hash": "2e6a01793da05baf70ed7b42ab6faf656c72672f95b61b92f7d38886943764c1",
-          "bytes": 121677,
-          "changedAt": "2026-11-30T11:54:40.186Z"
+          "label": "2.-adventna.pdf",
+          "hash": "03911d2fb9fb8ea020ff5aaf60df654720d6fa6f60ed4f76b096dea785e9f9aa",
+          "bytes": 122097,
+          "changedAt": "2026-12-07T11:46:55.186Z"
         },
         {
           "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/11/Advent-so-sv.-Janom-Pavlom-II-400x250.png",
@@ -121,9 +121,9 @@
       "ok": true,
       "error": null,
       "title": "Gréckokatolícka farnosť Zvolen -",
-      "textHash": "237b17af0e11d348462c4e42f0e4282cdbcabd54ec6d01a17945f59cd4eb077a",
-      "fingerprint": "2d8242cc92c584f366c4434950365a295c9eef1cdbd7b4dfa26e470115f2c91b",
-      "changedAt": "2026-12-06T01:47:13.935Z",
+      "textHash": "bacaf277d81e76c14db09a8b107b3c2c7cca5028dba89714db45769eb5647758",
+      "fingerprint": "a675fb273ba21382b440d126e19cbeb4fcf5a53636392af1857c52e14faa0621",
+      "changedAt": "2026-12-07T11:46:55.186Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Gréckokatolícka farnosť Zvolen s filialkou Žiar n. Hronom · Liturgický – december 2026 · Jurisdikčné územie (okresy): Zvolen, Banská Štiavnica, Krupina, Veľký Krtíš, Žarnovica, Žiar nad Hronom · „Dobrodinec nie je iba o darovaní. Na našich dobrodincov pamätáme v modlitbách a slávených liturgiách a pravidelní darcovia môžu využívať aj bonusy a zľavy u partnerov projektu. Je to naše poďakovanie za ich pravidelnú podporu. Informácie nájdete na webe.“ · „Kliknite si na www.dobrodinec.online , vyberte si svoju farnosť Zvolen a nastavte si pravidelný dar. Niekedy si môžeme povedať: „Čo zmení mojich pár eur?“ Ak sme však mnohí, práve malé pravidelné dary dokážu vytvoriť veľkú pomoc. Každé euro je dôležité. Veľké dielo môže vzniknúť z množstva malých darov. Každé euro sa počíta.“ · „Pravidelný dar, aj malý, pomáha každý mesiac a vytvára stabilnejšie podmienky pre život našej Cirkvi.“ · „Ďakujeme",
       "documents": [
