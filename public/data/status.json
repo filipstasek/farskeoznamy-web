@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T11:46:55.186Z",
+  "generatedAt": "2026-12-08T02:20:28.684Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "2f9247a26e9bdfcbfad4be414a17ccfd1a505710a4be5d86700f0f70c3d40926",
-      "fingerprint": "9e9cc975b46d9fcae84b60affdc69b969f2eebd2a4d5150ad16d32ddc398afc5",
-      "changedAt": "2026-12-07T01:56:12.772Z",
+      "textHash": "2d1e5df795acb3cb09625a43e16fdb04a1cb7e798b8d42d4ca9eaf7451a2fad5",
+      "fingerprint": "dcf06e5ce9c0451ba42abfe76d61c7fb74068230b5b20ab984b306c2a37a8508",
+      "changedAt": "2026-12-08T02:20:28.684Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 6. decembra – 13. decembra 2026 · Rozbaliť celý týždeň · 6 dec nedeľa DRUHÁ ADVENTNÁ NEDEĽA Prvá nedeľa · 07:00 Za členov ružencového bratstva · Kaniansky · 08:45 Lieskovec · Za + Elena, Juraj, rodičia a st.rodičia · Líška · 09:00 Farská · Za farnosť · Kraus · 10:30 Detská + Paulína a Anton Bendík, rodičia a brat Jozef · Líška · 11:00 Zolná · Na miestny úmysel · Kraus · 19:00 Mládež · + z rodiny Korčokovej a Babiakovej · Dominikán · 7 dec pondelok Dnes Sv. Ambróza, biskupa a učiteľa Cirkvi Spomienka · 06:00 + rodiča Mária, Ján a starí rodičia · Líška · 12:00 + krstní rodičia ich deti a vnúčatá · Kaniansky · 18:00 + manžel Pavol a rodičia z oboch strán · Kraus · 8 dec utorok Nepoškvrnené počatie preblahoslavenej · Panny Márie Slávnosť · 06:00 Za zdravie a Božiu pomoc pre Štefana a Evu · Líška · ",
+      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 6. decembra – 13. decembra 2026 · Rozbaliť celý týždeň · 6 dec nedeľa DRUHÁ ADVENTNÁ NEDEĽA Prvá nedeľa · 07:00 Za členov ružencového bratstva · Kaniansky · 08:45 Lieskovec · Za + Elena, Juraj, rodičia a st.rodičia · Líška · 09:00 Farská · Za farnosť · Kraus · 10:30 Detská + Paulína a Anton Bendík, rodičia a brat Jozef · Líška · 11:00 Zolná · Na miestny úmysel · Kraus · 19:00 Mládež · + z rodiny Korčokovej a Babiakovej · Dominikán · 7 dec pondelok Sv. Ambróza, biskupa a učiteľa Cirkvi Spomienka · 06:00 + rodiča Mária, Ján a starí rodičia · Líška · 12:00 + krstní rodičia ich deti a vnúčatá · Kaniansky · 18:00 + manžel Pavol a rodičia z oboch strán · Kraus · 8 dec utorok Dnes Nepoškvrnené počatie preblahoslavenej · Panny Márie Slávnosť · 06:00 Za zdravie a Božiu pomoc pre Štefana a Evu · Líška · ",
       "documents": [
         {
           "url": "https://res.cloudinary.com/dmx3wfvko/image/upload/f_auto,q_auto:best,c_limit,w_1440/v1636354841/pews_d58c75c231.png",
