@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-09T00:50:54.081Z",
+  "generatedAt": "2026-12-10T04:18:26.345Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "ca18d2bb62cf426e3f177e495e846c43e0b191416678cadba9650c4412c464b2",
-      "fingerprint": "8bf17e19de840cfa16099d5d3136dfe0a9948abd6d3321a2de0e5b1e8a5682ad",
-      "changedAt": "2026-12-09T00:50:54.081Z",
+      "textHash": "86dc07a77b3914a61bc3e4fb93f5175b7d46627a73e6a52a34ed2d97b00c727e",
+      "fingerprint": "5511ce8695531b248d31ab912d4dfcec123ed63ffdee373ccb33606729778b20",
+      "changedAt": "2026-12-10T04:18:26.345Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 6. decembra – 13. decembra 2026 · Rozbaliť celý týždeň · 6 dec nedeľa DRUHÁ ADVENTNÁ NEDEĽA Prvá nedeľa · 07:00 Za členov ružencového bratstva · Kaniansky · 08:45 Lieskovec · Za + Elena, Juraj, rodičia a st.rodičia · Líška · 09:00 Farská · Za farnosť · Kraus · 10:30 Detská + Paulína a Anton Bendík, rodičia a brat Jozef · Líška · 11:00 Zolná · Na miestny úmysel · Kraus · 19:00 Mládež · + z rodiny Korčokovej a Babiakovej · Dominikán · 7 dec pondelok Sv. Ambróza, biskupa a učiteľa Cirkvi Spomienka · 06:00 + rodiča Mária, Ján a starí rodičia · Líška · 12:00 + krstní rodičia ich deti a vnúčatá · Kaniansky · 18:00 + manžel Pavol a rodičia z oboch strán · Kraus · 8 dec utorok Nepoškvrnené počatie preblahoslavenej · Panny Márie Slávnosť · 06:00 Za zdravie a Božiu pomoc pre Štefana a Evu · Líška · 08:00",
       "documents": [
