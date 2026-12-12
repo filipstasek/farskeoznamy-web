@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "at": "2026-12-12T04:20:42.617Z",
+      "parishId": "zvolen-mesto",
+      "kind": "update",
+      "summary": "aktualizovaný text oznamov"
+    },
+    {
       "at": "2026-12-11T10:24:56.171Z",
       "parishId": "zvolen-mesto",
       "kind": "update",
