@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:07:56.311Z",
+  "generatedAt": "2026-12-14T15:51:39.108Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
@@ -78,18 +78,18 @@
       "error": null,
       "title": "Rozpis sv. omší a spovedania - Farnosť Zvolen-Západ - Dominikáni Zvolen",
       "textHash": "0c96d00f2e0be940881215004d51d2a39d6a4d389b33d3ac84304173bf2841f2",
-      "fingerprint": "8c0f3ad1d0172a1c1d02ba5c16cd0132ca93a32b4f968d2adcb7d32d213a6c0a",
-      "changedAt": "2026-12-07T11:46:55.186Z",
+      "fingerprint": "0a6ad130b4d3663c49c8e872e67bc5d2879b2446df8c02f38080eac2609918ea",
+      "changedAt": "2026-12-14T15:51:39.108Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Advent so svätým Jánom Pavlom II. · Advent nie je iba čakaním na Vianoce. Je to cesta, počas ktorej môžeme každý deň viac otvárať svoje srdce Kristovi. Pozývame vás prežiť tohtoročný Advent v duchovnom sprevádzaní svätého Jána Pavla II. Na každý deň vám ponúkame myšlienku svätého pápeža v...",
       "documents": [
         {
-          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/2.-adventna.pdf",
+          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/3.-adventna.pdf",
           "type": "pdf",
-          "label": "2.-adventna.pdf",
-          "hash": "03911d2fb9fb8ea020ff5aaf60df654720d6fa6f60ed4f76b096dea785e9f9aa",
-          "bytes": 122097,
-          "changedAt": "2026-12-07T11:46:55.186Z"
+          "label": "3.-adventna.pdf",
+          "hash": "c2bac019a909080ce8042359ba2b821a9aae1e777201590e9f5336d556f96f0e",
+          "bytes": 123615,
+          "changedAt": "2026-12-14T15:51:39.108Z"
         },
         {
           "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/11/Advent-so-sv.-Janom-Pavlom-II-400x250.png",

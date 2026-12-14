@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "at": "2026-12-14T15:51:39.108Z",
+      "parishId": "zvolen-zapad",
+      "kind": "update",
+      "summary": "nový dokument: 3.-adventna.pdf; odstránený dokument: 2.-adventna.pdf"
+    },
+    {
       "at": "2026-12-14T01:07:56.311Z",
       "parishId": "zvolen-mesto",
       "kind": "update",
