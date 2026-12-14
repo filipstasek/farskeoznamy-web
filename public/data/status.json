@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T08:44:16.924Z",
+  "generatedAt": "2026-12-14T01:07:56.311Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "c9d79421755f63ad7445682549b87fb363d7651d3a944edca6e1fee72aef1e01",
-      "fingerprint": "48c160e7231d7501a645afea2649a624db079805d1af1fedfde401ee97e77c44",
-      "changedAt": "2026-12-13T08:44:16.924Z",
+      "textHash": "0fad1c9cb370a927ebe10de8e9d9e499c104de4635d4b41872bf877ea56acfea",
+      "fingerprint": "e1fa6e4533aa81a8b4bc0fbf2e794e773759b968c49a38c2931c6db275d59649",
+      "changedAt": "2026-12-14T01:07:56.311Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 13. decembra – 20. decembra 2026 · Rozbaliť celý týždeň · 13 dec nedeľa Dnes TRETIA ADVENTNÁ NEDEĽA · Nedeľa Gaudete · 07:00 + synovia Andrej a Martin – 5. výročie · Kraus · 08:45 Lieskovec · Za + Katarína, Mikuláš, Imrich, Mária, Ondrej, Imrich a st.rodičia · Kraus · 09:00 Farská · Za farnosť · Kaniansky · 10:30 Detská Za + rodinu Sklenkovú, Kamenskú a Krnáčovú · Líška · 19:00 Mládež · + Jozef Vištiak, súrodenci, rodičia a starí rodičia · Dominikán · 14 dec pondelok Sv. Jána od Kríža, kňaza a učiteľa Cirkvi Spomienka · 06:00 + Ladislav a Martin · Kraus · 12:00 Za zdravie a BP pre Gondekovú Máriu · Kaniansky · 18:00 Za zdravie a BP pre Romana Marcineka · Líška · 15 dec utorok Utorok po Tretej adventnej nedeli · 06:00 + brata Pavla a syna Pavla · Kraus · 12:00 Za zdravie a BP pre Miladu s manžel",
+      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 13. decembra – 20. decembra 2026 · Rozbaliť celý týždeň · 13 dec nedeľa TRETIA ADVENTNÁ NEDEĽA · Nedeľa Gaudete · 07:00 + synovia Andrej a Martin – 5. výročie · Kraus · 08:45 Lieskovec · Za + Katarína, Mikuláš, Imrich, Mária, Ondrej, Imrich a st.rodičia · Kraus · 09:00 Farská · Za farnosť · Kaniansky · 10:30 Detská Za + rodinu Sklenkovú, Kamenskú a Krnáčovú · Líška · 19:00 Mládež · + Jozef Vištiak, súrodenci, rodičia a starí rodičia · Dominikán · 14 dec pondelok Dnes Sv. Jána od Kríža, kňaza a učiteľa Cirkvi Spomienka · 06:00 + Ladislav a Martin · Kraus · 12:00 Za zdravie a BP pre Gondekovú Máriu · Kaniansky · 18:00 Za zdravie a BP pre Romana Marcineka · Líška · 15 dec utorok Utorok po Tretej adventnej nedeli · 06:00 + brata Pavla a syna Pavla · Kraus · 12:00 Za zdravie a BP pre Miladu s manžel",
       "documents": [
         {
           "url": "https://res.cloudinary.com/dmx3wfvko/image/upload/f_auto,q_auto:best,c_limit,w_1440/v1636354841/pews_d58c75c231.png",
@@ -41,11 +41,11 @@
       "ok": true,
       "error": null,
       "title": "Farnosť Božského srdca Ježišovho – Farské oznamy",
-      "textHash": "45c9d688e7e42e94486ee4e29f13cbb284f2c0252eda021f93e4a0be53bbc434",
-      "fingerprint": "d226d1fe060e6944c6a674cb7f2c2e17e589ea4b2b3d6230739ecd1132ebf8cc",
-      "changedAt": "2026-12-13T08:44:16.924Z",
+      "textHash": "2b95814b6a1daefe633a344ed1426b0ff73c83e301193ba2a2b3041c3e9ef011",
+      "fingerprint": "83c0cd67f8ec6ae4b8d8fc8cc1deba71b2e7bec9c807431185d47af62cd857a6",
+      "changedAt": "2026-12-14T01:07:56.311Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Príležitostné oznamy · Aktuálne farské oznamy · Archív farských oznamov · 3. adventná nedeľa (13. 12. 2026) · 2. adventná nedeľa (06. 12. 2026) · 1. adventná nedeľa (29. 11. 2026) · Ďalší obsah · Liturgia dňa · Pastierske listy · Správy TkKBS · (roluj ponad správy pre zobrazenie ďalších správ) · Katolícke médiá · Rádio LUMEN · Rádio MÁRIA · Televízia LUX · Katechézy pp. Leva XIV. · Vatikánsky rozhlas · Dnešné vysielanie · Včerajšie vysielanie · 1 · 2 · 3",
+      "excerpt": "Príležitostné oznamy · Aktuálne farské oznamy · Archív farských oznamov · Ďalší obsah · Liturgia dňa · Pastierske listy · Správy TkKBS · (roluj ponad správy pre zobrazenie ďalších správ) · Katolícke médiá · Rádio LUMEN · Rádio MÁRIA · Televízia LUX · Katechézy pp. Leva XIV. · Vatikánsky rozhlas · Dnešné vysielanie · Včerajšie vysielanie · 1 · 2 · 3",
       "documents": [
         {
           "url": "https://www.farasekier.sk/userfiles/downloads/bb-250-konferencia-program.pdf",
@@ -62,30 +62,6 @@
           "hash": "79eff7fb699bd6ec208546f1fc0fde3d86be0bb88d3b649d29b934a6629efe54",
           "bytes": 54531,
           "changedAt": "2026-06-12T18:21:56.006Z"
-        },
-        {
-          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/13122026.jpg",
-          "type": "image",
-          "label": "13122026.jpg",
-          "hash": "503c02b73703476db372006bf327027af0a1f8728d46243abf2dfb91afcf2191",
-          "bytes": 1017254,
-          "changedAt": "2026-12-13T08:44:16.924Z"
-        },
-        {
-          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/06122026.jpg",
-          "type": "image",
-          "label": "06122026.jpg",
-          "hash": "38b30925c47cec2a565c9cc6a4c31d4baa0bf0f0cad830cddd3226f89892c381",
-          "bytes": 1916518,
-          "changedAt": "2026-12-06T01:47:13.935Z"
-        },
-        {
-          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/29112026.jpg",
-          "type": "image",
-          "label": "29112026.jpg",
-          "hash": "60ce43aa9421a8b0540843f94bc0e03967994f34658ba5cbb35d8a5af06c5c7f",
-          "bytes": 1152394,
-          "changedAt": "2026-11-29T02:19:14.588Z"
         },
         {
           "url": "https://www.farasekier.sk/userfiles/images/clanky/google-maps.png",
