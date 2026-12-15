@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-14T15:51:39.108Z",
+  "generatedAt": "2026-12-15T12:50:09.549Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "0fad1c9cb370a927ebe10de8e9d9e499c104de4635d4b41872bf877ea56acfea",
-      "fingerprint": "e1fa6e4533aa81a8b4bc0fbf2e794e773759b968c49a38c2931c6db275d59649",
-      "changedAt": "2026-12-14T01:07:56.311Z",
+      "textHash": "8de9386526d48eebc5effb02bad05ff3dbb308ba1393d00e9d3dcffef8aaff2e",
+      "fingerprint": "fdd663639a3cd7b380e05b174a4c74c4f33baaa42f85f5c5593ee30163923e94",
+      "changedAt": "2026-12-15T12:50:09.549Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 13. decembra – 20. decembra 2026 · Rozbaliť celý týždeň · 13 dec nedeľa TRETIA ADVENTNÁ NEDEĽA · Nedeľa Gaudete · 07:00 + synovia Andrej a Martin – 5. výročie · Kraus · 08:45 Lieskovec · Za + Katarína, Mikuláš, Imrich, Mária, Ondrej, Imrich a st.rodičia · Kraus · 09:00 Farská · Za farnosť · Kaniansky · 10:30 Detská Za + rodinu Sklenkovú, Kamenskú a Krnáčovú · Líška · 19:00 Mládež · + Jozef Vištiak, súrodenci, rodičia a starí rodičia · Dominikán · 14 dec pondelok Dnes Sv. Jána od Kríža, kňaza a učiteľa Cirkvi Spomienka · 06:00 + Ladislav a Martin · Kraus · 12:00 Za zdravie a BP pre Gondekovú Máriu · Kaniansky · 18:00 Za zdravie a BP pre Romana Marcineka · Líška · 15 dec utorok Utorok po Tretej adventnej nedeli · 06:00 + brata Pavla a syna Pavla · Kraus · 12:00 Za zdravie a BP pre Miladu s manžel",
+      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 13. decembra – 20. decembra 2026 · Rozbaliť celý týždeň · 13 dec nedeľa TRETIA ADVENTNÁ NEDEĽA · Nedeľa Gaudete · 07:00 + synovia Andrej a Martin – 5. výročie · Kraus · 08:45 Lieskovec · Za + Katarína, Mikuláš, Imrich, Mária, Ondrej, Imrich a st.rodičia · Kraus · 09:00 Farská · Za farnosť · Kaniansky · 10:30 Detská Za + rodinu Sklenkovú, Kamenskú a Krnáčovú · Líška · 19:00 Mládež · + Jozef Vištiak, súrodenci, rodičia a starí rodičia · Dominikán · 14 dec pondelok Sv. Jána od Kríža, kňaza a učiteľa Cirkvi Spomienka · 06:00 + Ladislav a Martin · Kraus · 12:00 Za zdravie a BP pre Gondekovú Máriu · Kaniansky · 18:00 Za zdravie a BP pre Romana Marcineka · Líška · 15 dec utorok Dnes Utorok po Tretej adventnej nedeli · 06:00 + brata Pavla a syna Pavla · Kraus · 12:00 Za zdravie a BP pre Miladu s manžel",
       "documents": [
         {
           "url": "https://res.cloudinary.com/dmx3wfvko/image/upload/f_auto,q_auto:best,c_limit,w_1440/v1636354841/pews_d58c75c231.png",
