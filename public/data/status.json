@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:30:28.220Z",
+  "generatedAt": "2026-12-18T16:22:49.402Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
@@ -77,11 +77,11 @@
       "ok": true,
       "error": null,
       "title": "Rozpis sv. omší a spovedania - Farnosť Zvolen-Západ - Dominikáni Zvolen",
-      "textHash": "0c96d00f2e0be940881215004d51d2a39d6a4d389b33d3ac84304173bf2841f2",
-      "fingerprint": "0a6ad130b4d3663c49c8e872e67bc5d2879b2446df8c02f38080eac2609918ea",
-      "changedAt": "2026-12-14T15:51:39.108Z",
+      "textHash": "431b4e959792612cedde8c928b4599577fe5d65c8eca9e1ad57b562da9aca418",
+      "fingerprint": "3a5a975852ca88d821d232850589e247aa7d5ab89ca9c6f2af4f03779fb23550",
+      "changedAt": "2026-12-18T16:22:49.402Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Advent so svätým Jánom Pavlom II. · Advent nie je iba čakaním na Vianoce. Je to cesta, počas ktorej môžeme každý deň viac otvárať svoje srdce Kristovi. Pozývame vás prežiť tohtoročný Advent v duchovnom sprevádzaní svätého Jána Pavla II. Na každý deň vám ponúkame myšlienku svätého pápeža v...",
+      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Uchvátení Kristom – Dni rozlišovania povolania · Pozývame mužov, ktorí rozlišujú svoje povolanie a zaujímajú sa o dominikánsku spiritualitu, stráviť víkend 12. – 14. februára 2027 v našom kláštore. Bližšie informácie nájdete tu:...",
       "documents": [
         {
           "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/3.-adventna.pdf",
@@ -92,12 +92,12 @@
           "changedAt": "2026-12-14T15:51:39.108Z"
         },
         {
-          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/11/Advent-so-sv.-Janom-Pavlom-II-400x250.png",
+          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/Vikend-v-klastore-sirka-400x250.png",
           "type": "image",
-          "label": "Advent-so-sv.-Janom-Pavlom-II-400x250.png",
-          "hash": "267f4042b12a426008cb86e7bb2a2cfbeecf0c56b2ba1c93376486ffe42768f1",
-          "bytes": 71993,
-          "changedAt": "2026-11-29T02:19:14.588Z"
+          "label": "Vikend-v-klastore-sirka-400x250.png",
+          "hash": "209d6f159618d14f24392c15a2f542b01e59ab7baf41e7b439a5331998422360",
+          "bytes": 168298,
+          "changedAt": "2026-12-18T16:22:49.402Z"
         }
       ]
     },
