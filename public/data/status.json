@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T13:24:05.715Z",
+  "generatedAt": "2026-12-19T18:36:50.383Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "ff98ad45e7f942e4120edc876794d8ab7ab7e65409c501b727990bbf2698bba2",
-      "fingerprint": "3721e91c9e3cf85328ae0a56cd1b16296ef42cf086553b9edd893b62b4fc1a5a",
-      "changedAt": "2026-12-19T00:42:16.326Z",
+      "textHash": "982c076f64001806497450416e2fd837f6f73c57a4d039b0c9fe349ae0d3d58e",
+      "fingerprint": "fb311bd17511b77c0c08a3bd0f534abf28c1da61c4e81dbd9f13358a8a4c64e5",
+      "changedAt": "2026-12-19T18:36:50.383Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 13. decembra – 20. decembra 2026 · Rozbaliť celý týždeň · 13 dec nedeľa TRETIA ADVENTNÁ NEDEĽA · Nedeľa Gaudete · 07:00 + synovia Andrej a Martin – 5. výročie · Kraus · 08:45 Lieskovec · Za + Katarína, Mikuláš, Imrich, Mária, Ondrej, Imrich a st.rodičia · Kraus · 09:00 Farská · Za farnosť · Kaniansky · 10:30 Detská Za + rodinu Sklenkovú, Kamenskú a Krnáčovú · Líška · 19:00 Mládež · + Jozef Vištiak, súrodenci, rodičia a starí rodičia · Dominikán · 14 dec pondelok Sv. Jána od Kríža, kňaza a učiteľa Cirkvi Spomienka · 06:00 + Ladislav a Martin · Kraus · 12:00 Za zdravie a BP pre Gondekovú Máriu · Kaniansky · 18:00 Za zdravie a BP pre Romana Marcineka · Líška · 15 dec utorok Utorok po Tretej adventnej nedeli · 06:00 + brata Pavla a syna Pavla · Kraus · 12:00 Za zdravie a BP pre Miladu s manželom a ",
       "documents": [
@@ -77,11 +77,11 @@
       "ok": true,
       "error": null,
       "title": "Rozpis sv. omší a spovedania - Farnosť Zvolen-Západ - Dominikáni Zvolen",
-      "textHash": "431b4e959792612cedde8c928b4599577fe5d65c8eca9e1ad57b562da9aca418",
-      "fingerprint": "3a5a975852ca88d821d232850589e247aa7d5ab89ca9c6f2af4f03779fb23550",
-      "changedAt": "2026-12-18T16:22:49.402Z",
+      "textHash": "3269ae5e857347263f864178e329e3a6c0a6587e40fa89f55d539c37033a1cb9",
+      "fingerprint": "2ef0a4f35e0e1be1eb0e3904bea2ae2d3dbd94fe9e925010b6a290a44ec8a54e",
+      "changedAt": "2026-12-19T18:36:50.383Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Uchvátení Kristom – Dni rozlišovania povolania · Pozývame mužov, ktorí rozlišujú svoje povolanie a zaujímajú sa o dominikánsku spiritualitu, stráviť víkend 12. – 14. februára 2027 v našom kláštore. Bližšie informácie nájdete tu:...",
+      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Jasličková pobožnosť · V piatok 25. 12. 2026 po rodinnej sv. omši o 10.30 hod. vás pozývame na jasličkovú pobožnosť, ktorú pripravili deti našej farnosti a rodinný spevácky zbor Západniarik.",
       "documents": [
         {
           "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/3.-adventna.pdf",
@@ -92,12 +92,12 @@
           "changedAt": "2026-12-14T15:51:39.108Z"
         },
         {
-          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/Vikend-v-klastore-sirka-400x250.png",
+          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/Jaslickova-poboznost-2026-400x250.png",
           "type": "image",
-          "label": "Vikend-v-klastore-sirka-400x250.png",
-          "hash": "209d6f159618d14f24392c15a2f542b01e59ab7baf41e7b439a5331998422360",
-          "bytes": 168298,
-          "changedAt": "2026-12-18T16:22:49.402Z"
+          "label": "Jaslickova-poboznost-2026-400x250.png",
+          "hash": "5f4dd08b27e347e8cbce3474cb7607f0067ef47c959c95ffcced7abe6652734c",
+          "bytes": 102962,
+          "changedAt": "2026-12-19T18:36:50.383Z"
         }
       ]
     },
