@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:21:49.085Z",
+  "generatedAt": "2026-12-21T09:19:00.244Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
@@ -85,19 +85,19 @@
       "ok": true,
       "error": null,
       "title": "Rozpis sv. omší a spovedania - Farnosť Zvolen-Západ - Dominikáni Zvolen",
-      "textHash": "3269ae5e857347263f864178e329e3a6c0a6587e40fa89f55d539c37033a1cb9",
-      "fingerprint": "2ef0a4f35e0e1be1eb0e3904bea2ae2d3dbd94fe9e925010b6a290a44ec8a54e",
-      "changedAt": "2026-12-19T18:36:50.383Z",
+      "textHash": "f935aa3aa23d12d96a339e498098102337e4e9975c5c455d51e1ea4ae780a776",
+      "fingerprint": "556648ff6acfab0f7035e91e94ef382beb6e3dcfbfc98ef7fdf455bb5f37d74a",
+      "changedAt": "2026-12-21T09:19:00.244Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Jasličková pobožnosť · V piatok 25. 12. 2026 po rodinnej sv. omši o 10.30 hod. vás pozývame na jasličkovú pobožnosť, ktorú pripravili deti našej farnosti a rodinný spevácky zbor Západniarik.",
+      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť [728.72 KB] · Aktuálne · Pozývame vás · Jasličková pobožnosť · V piatok 25. 12. 2026 po rodinnej sv. omši o 10.30 hod. vás pozývame na jasličkovú pobožnosť, ktorú pripravili deti našej farnosti a rodinný spevácky zbor Západniarik.",
       "documents": [
         {
-          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/3.-adventna.pdf",
-          "type": "pdf",
-          "label": "3.-adventna.pdf",
-          "hash": "c2bac019a909080ce8042359ba2b821a9aae1e777201590e9f5336d556f96f0e",
-          "bytes": 123615,
-          "changedAt": "2026-12-14T15:51:39.108Z"
+          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/4.-adventna_page-0001.jpg",
+          "type": "image",
+          "label": "4.-adventna_page-0001.jpg",
+          "hash": "f2cf408306c731036a1e175de134e0b5d77d0a35c452ea7407ad927408e64410",
+          "bytes": 746207,
+          "changedAt": "2026-12-21T09:19:00.244Z"
         },
         {
           "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/Jaslickova-poboznost-2026-400x250.png",
