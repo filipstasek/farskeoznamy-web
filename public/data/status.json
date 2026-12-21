@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:19:00.244Z",
+  "generatedAt": "2026-12-21T19:14:40.216Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
@@ -85,27 +85,27 @@
       "ok": true,
       "error": null,
       "title": "Rozpis sv. omší a spovedania - Farnosť Zvolen-Západ - Dominikáni Zvolen",
-      "textHash": "f935aa3aa23d12d96a339e498098102337e4e9975c5c455d51e1ea4ae780a776",
-      "fingerprint": "556648ff6acfab0f7035e91e94ef382beb6e3dcfbfc98ef7fdf455bb5f37d74a",
-      "changedAt": "2026-12-21T09:19:00.244Z",
+      "textHash": "7b3833b1800a56c9a3472de049d4dd58986d42f2dee322bd77bdafdc376d6f3b",
+      "fingerprint": "872853a54dd561d96d59866f40cedbf3a4ae2248923946b5a4f1193fbd6551ae",
+      "changedAt": "2026-12-21T19:14:40.216Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť [728.72 KB] · Aktuálne · Pozývame vás · Jasličková pobožnosť · V piatok 25. 12. 2026 po rodinnej sv. omši o 10.30 hod. vás pozývame na jasličkovú pobožnosť, ktorú pripravili deti našej farnosti a rodinný spevácky zbor Západniarik.",
+      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Prosba pre snúbencov · Prosíme snúbencov, ktorí v roku 2027 plánujú sobáš v našej farnosti, aby prišli na farský úrad v dostatočnom predstihu (ideálne 6 až 12 mesiacov vopred). Podľa usmernenia KBS je kvalitná príprava na manželstvo dlhšou cestou, nielen vybavením formalít. Jej súčasťou je...",
       "documents": [
         {
-          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/4.-adventna_page-0001.jpg",
-          "type": "image",
-          "label": "4.-adventna_page-0001.jpg",
-          "hash": "f2cf408306c731036a1e175de134e0b5d77d0a35c452ea7407ad927408e64410",
-          "bytes": 746207,
-          "changedAt": "2026-12-21T09:19:00.244Z"
+          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/4.-adventna.pdf",
+          "type": "pdf",
+          "label": "4.-adventna.pdf",
+          "hash": "e3aef5858b447706f016f6054f8be507aae2969e27a47d721444b4b8d91d736e",
+          "bytes": 125285,
+          "changedAt": "2026-12-21T19:14:40.216Z"
         },
         {
-          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/Jaslickova-poboznost-2026-400x250.png",
+          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/Plagat-KPM-Rast-v-laske-v-logike-daru_page-0001-1-e1797851088985-400x250.jpg",
           "type": "image",
-          "label": "Jaslickova-poboznost-2026-400x250.png",
-          "hash": "5f4dd08b27e347e8cbce3474cb7607f0067ef47c959c95ffcced7abe6652734c",
-          "bytes": 102962,
-          "changedAt": "2026-12-19T18:36:50.383Z"
+          "label": "Plagat-KPM-Rast-v-laske-v-logike-daru_page-0001-1-e1797851088985-400x250.jpg",
+          "hash": "ab5af241eb71d9b42409e697bd7d202a2fe6d1a217adeff0c1d666859eae97b6",
+          "bytes": 17734,
+          "changedAt": "2026-12-21T19:14:40.216Z"
         }
       ]
     },
