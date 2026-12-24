@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:16:24.845Z",
+  "generatedAt": "2026-12-24T18:58:47.513Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
@@ -41,11 +41,11 @@
       "ok": true,
       "error": null,
       "title": "Farnosť Božského srdca Ježišovho – Farské oznamy",
-      "textHash": "a136e1119f9bdaddc4d4f14072db387e09dab522bd375c77459e76b6b6752974",
-      "fingerprint": "410f1a83debeaab2eda7a4f48ea48a3dba0074f5deea2069c3a8565bc1f5cd44",
-      "changedAt": "2026-12-20T01:12:52.012Z",
+      "textHash": "cdb220415cc7e7ee384f7388b17a56b4ee4a4a2a7f93e57010ff192abec3a8e3",
+      "fingerprint": "37bd29c88563d2f11ccc675c93c4f780cbe0ab347710d56b53d32381b815d5fc",
+      "changedAt": "2026-12-24T18:58:47.513Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Príležitostné oznamy · Aktuálne farské oznamy · Archív farských oznamov · 4. adventná nedeľa (20. 12. 2026) · Ďalší obsah · Liturgia dňa · Pastierske listy · Správy TkKBS · (roluj ponad správy pre zobrazenie ďalších správ) · Katolícke médiá · Rádio LUMEN · Rádio MÁRIA · Televízia LUX · Katechézy pp. Leva XIV. · Vatikánsky rozhlas · Dnešné vysielanie · Včerajšie vysielanie · 1 · 2 · 3",
+      "excerpt": "Príležitostné oznamy · Pozvánka na 18. ročník Farského plesu · Zverejnené 24.12.2026. · Aktuálne farské oznamy · Archív farských oznamov · 4. adventná nedeľa (20. 12. 2026) · 3. adventná nedeľa (13. 12. 2026) · 2. adventná nedeľa (06. 12. 2026) · 1. adventná nedeľa (29. 11. 2026) · Ďalší obsah · Liturgia dňa · Pastierske listy · Správy TkKBS · (roluj ponad správy pre zobrazenie ďalších správ) · Katolícke médiá · Rádio LUMEN · Rádio MÁRIA · Televízia LUX · Katechézy pp. Leva XIV. · Vatikánsky rozhlas · Dnešné vysielanie · Včerajšie vysielanie · 1 · 2 · 3",
       "documents": [
         {
           "url": "https://www.farasekier.sk/userfiles/downloads/bb-250-konferencia-program.pdf",
@@ -64,12 +64,44 @@
           "changedAt": "2026-06-12T18:21:56.006Z"
         },
         {
+          "url": "https://www.farasekier.sk/userfiles/images/ples2027.jpg",
+          "type": "image",
+          "label": "ples2027.jpg",
+          "hash": "101a0451c782d30282d7160bf94e57ed175790b9d51ad78c33e20054a3b8b249",
+          "bytes": 254419,
+          "changedAt": "2026-12-24T18:58:47.513Z"
+        },
+        {
           "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/20122026.jpg",
           "type": "image",
           "label": "20122026.jpg",
           "hash": "a76158962896d899e0a640d5579cefe3384aac4c4f44664acdcc9a72b06ebc6f",
           "bytes": 1428585,
           "changedAt": "2026-12-20T01:12:52.012Z"
+        },
+        {
+          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/13122026.jpg",
+          "type": "image",
+          "label": "13122026.jpg",
+          "hash": "503c02b73703476db372006bf327027af0a1f8728d46243abf2dfb91afcf2191",
+          "bytes": 1017254,
+          "changedAt": "2026-12-24T18:58:47.513Z"
+        },
+        {
+          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/06122026.jpg",
+          "type": "image",
+          "label": "06122026.jpg",
+          "hash": "38b30925c47cec2a565c9cc6a4c31d4baa0bf0f0cad830cddd3226f89892c381",
+          "bytes": 1916518,
+          "changedAt": "2026-12-24T18:58:47.513Z"
+        },
+        {
+          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/29112026.jpg",
+          "type": "image",
+          "label": "29112026.jpg",
+          "hash": "60ce43aa9421a8b0540843f94bc0e03967994f34658ba5cbb35d8a5af06c5c7f",
+          "bytes": 1152394,
+          "changedAt": "2026-12-24T18:58:47.513Z"
         },
         {
           "url": "https://www.farasekier.sk/userfiles/images/clanky/google-maps.png",
