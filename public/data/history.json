@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "at": "2026-12-24T23:37:07.247Z",
+      "parishId": "zvolen-mesto",
+      "kind": "update",
+      "summary": "aktualizovaný text oznamov"
+    },
+    {
       "at": "2026-12-24T18:58:47.513Z",
       "parishId": "zvolen-sekier",
       "kind": "update",
@@ -1791,12 +1797,6 @@
     {
       "at": "2026-06-12T18:21:56.006Z",
       "parishId": "grkat-zvolen",
-      "kind": "first",
-      "summary": "začaté sledovanie oznamov"
-    },
-    {
-      "at": "2026-06-12T18:21:56.006Z",
-      "parishId": "cup-zvolen",
       "kind": "first",
       "summary": "začaté sledovanie oznamov"
     }
