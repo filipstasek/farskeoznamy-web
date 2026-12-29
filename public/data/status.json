@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T04:43:37.925Z",
+  "generatedAt": "2026-12-29T13:44:25.913Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "cb15d564cce9a146da1b9d1d06595f69a32917dedeacd6f5561d11241be70622",
-      "fingerprint": "9e2d458148bfb500c0f33eaa4fdab8338bffd4a4aa3045444826479cb042bc7b",
-      "changedAt": "2026-12-29T04:43:37.925Z",
+      "textHash": "e68be69ebf74b25bf6dc3a60d59b325139757ab5b43c7c8de77ca3bd6f9de84b",
+      "fingerprint": "481b835a52e5f70c452c34c5e8620f441166354249dc6ebafb08b4ef0a8a70ed",
+      "changedAt": "2026-12-29T13:44:25.913Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 27. decembra 2026 – 3. januára 2027 · Rozbaliť celý týždeň · 27 dec nedeľa Svätej rodiny – Ježiša, Márie a Jozefa Sviatok · 07:00 + Július Húska · Kaniansky · 08:45 Lieskovec · Za BP pre rod. Ivana a Marty, Jána a Terézie · Líška · 09:00 Za farnosť · Kraus · 10:30 Detská · + Milan Drugda – 1. výročie · Líška · 19:00 Mládežnícka · + Magdaléna a Peter Kurejcoví a synovia · Jombík · 28 dec pondelok Svätých Neviniatok, mučeníkov Sviatok · 06:30 Poďakovanie za 52 r. manželstva · Jombík · 12:00 + Michal Boďa, rodičia a svokrovci · Kaniansky · 18:00 Za zdravie a BP a dary DS pre Timku, Gabriela, Milana a Margarétku · Líška · 29 dec utorok Dnes Piaty deň v oktáve narodenia Pána · 06:30 + mama Marta, starí rodičia Mária a Anton · Jombík · 12:00 + Pavol Lihosit, Rozália Kozová a pravnúčik Riško · Kanians",
+      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 27. decembra 2026 – 3. januára 2027 · Rozbaliť celý týždeň · 27 dec nedeľa Svätej rodiny – Ježiša, Márie a Jozefa Sviatok · 07:00 + Július Húska · Kaniansky · 08:45 Lieskovec · Za BP pre rod. Ivana a Marty, Jána a Terézie · Líška · 09:00 Za farnosť · Kraus · 10:30 Detská · + Milan Drugda – 1. výročie · Líška · 19:00 Mládežnícka · + Magdaléna a Peter Kurejcoví a synovia · Jombík · 28 dec pondelok Svätých Neviniatok, mučeníkov Sviatok · 06:30 Poďakovanie za 52 r. manželstva · Líška · 12:00 + Michal Boďa, rodičia a svokrovci · Kaniansky · 18:00 Za zdravie a BP a dary DS pre Timku, Gabriela, Milana a Margarétku · Jombík · 29 dec utorok Dnes Piaty deň v oktáve narodenia Pána · 06:30 + mama Marta, starí rodičia Mária a Anton · Líška · 12:00 + Pavol Lihosit, Rozália Kozová a pravnúčik Riško · Kaniansk",
       "documents": [
         {
           "url": "https://res.cloudinary.com/dmx3wfvko/image/upload/f_auto,q_auto:best,c_limit,w_1440/v1636354841/pews_d58c75c231.png",
@@ -126,18 +126,18 @@
       "error": null,
       "title": "Rozpis sv. omší a spovedania - Farnosť Zvolen-Západ - Dominikáni Zvolen",
       "textHash": "ec59ac21da74270b30826c2d0ab9751b2f182bb74851647ccd19d88bc9d0f38d",
-      "fingerprint": "5a34176bfdeaa776c657e0b89c178fdf0f4b03140bc3b6b3e88909617c838982",
-      "changedAt": "2026-12-26T23:47:40.916Z",
+      "fingerprint": "1781e225ac7fdb45c9e6d8f29678279e2a2b1c8887611fe7f5f4a17f587f2918",
+      "changedAt": "2026-12-29T13:44:25.913Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Novoročný koncert SolCanto · Srdečne vás pozývame začať nový rok kultúrnym osviežením v podobe koncertu ansámblu SolCanto, ktorý sa uskutoční v nedeľu 3. januára 2027 o 16:00 hod. v našom Kostole sv. Dominika vo Zvolene na Západe.",
       "documents": [
         {
-          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/4.-adventna.pdf",
+          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/Sv.-Rodina.pdf",
           "type": "pdf",
-          "label": "4.-adventna.pdf",
-          "hash": "e3aef5858b447706f016f6054f8be507aae2969e27a47d721444b4b8d91d736e",
-          "bytes": 125285,
-          "changedAt": "2026-12-21T19:14:40.216Z"
+          "label": "Sv.-Rodina.pdf",
+          "hash": "8352008225c47b84cb1fe99d4f208fbad187f1df3f8fa59a301f856f818555bd",
+          "bytes": 166821,
+          "changedAt": "2026-12-29T13:44:25.913Z"
         },
         {
           "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/Novorocny-koncert-2027-Zvolen-Zapad-400x250.png",
