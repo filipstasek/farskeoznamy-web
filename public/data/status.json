@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T13:44:25.913Z",
+  "generatedAt": "2026-12-30T02:00:25.622Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "e68be69ebf74b25bf6dc3a60d59b325139757ab5b43c7c8de77ca3bd6f9de84b",
-      "fingerprint": "481b835a52e5f70c452c34c5e8620f441166354249dc6ebafb08b4ef0a8a70ed",
-      "changedAt": "2026-12-29T13:44:25.913Z",
+      "textHash": "09146f4ca61562b71791b1d693bece6f586f27641c3bdbde9114a9a896b69531",
+      "fingerprint": "69d8b13485d96e06c1d80d26d43d2069217c82067991cfcf61357d61c36f678f",
+      "changedAt": "2026-12-30T02:00:25.622Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 27. decembra 2026 – 3. januára 2027 · Rozbaliť celý týždeň · 27 dec nedeľa Svätej rodiny – Ježiša, Márie a Jozefa Sviatok · 07:00 + Július Húska · Kaniansky · 08:45 Lieskovec · Za BP pre rod. Ivana a Marty, Jána a Terézie · Líška · 09:00 Za farnosť · Kraus · 10:30 Detská · + Milan Drugda – 1. výročie · Líška · 19:00 Mládežnícka · + Magdaléna a Peter Kurejcoví a synovia · Jombík · 28 dec pondelok Svätých Neviniatok, mučeníkov Sviatok · 06:30 Poďakovanie za 52 r. manželstva · Líška · 12:00 + Michal Boďa, rodičia a svokrovci · Kaniansky · 18:00 Za zdravie a BP a dary DS pre Timku, Gabriela, Milana a Margarétku · Jombík · 29 dec utorok Dnes Piaty deň v oktáve narodenia Pána · 06:30 + mama Marta, starí rodičia Mária a Anton · Líška · 12:00 + Pavol Lihosit, Rozália Kozová a pravnúčik Riško · Kaniansk",
+      "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 27. decembra 2026 – 3. januára 2027 · Rozbaliť celý týždeň · 27 dec nedeľa Svätej rodiny – Ježiša, Márie a Jozefa Sviatok · 07:00 + Július Húska · Kaniansky · 08:45 Lieskovec · Za BP pre rod. Ivana a Marty, Jána a Terézie · Líška · 09:00 Za farnosť · Kraus · 10:30 Detská · + Milan Drugda – 1. výročie · Líška · 19:00 Mládežnícka · + Magdaléna a Peter Kurejcoví a synovia · Jombík · 28 dec pondelok Svätých Neviniatok, mučeníkov Sviatok · 06:30 Poďakovanie za 52 r. manželstva · Líška · 12:00 + Michal Boďa, rodičia a svokrovci · Kaniansky · 18:00 Za zdravie a BP a dary DS pre Timku, Gabriela, Milana a Margarétku · Jombík · 29 dec utorok Piaty deň v oktáve narodenia Pána · 06:30 + mama Marta, starí rodičia Mária a Anton · Líška · 12:00 + Pavol Lihosit, Rozália Kozová a pravnúčik Riško · Kaniansky · 1",
       "documents": [
         {
           "url": "https://res.cloudinary.com/dmx3wfvko/image/upload/f_auto,q_auto:best,c_limit,w_1440/v1636354841/pews_d58c75c231.png",
