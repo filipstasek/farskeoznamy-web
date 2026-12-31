@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:48:30.447Z",
+  "generatedAt": "2026-12-31T15:29:28.807Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
@@ -153,9 +153,9 @@
       "ok": true,
       "error": null,
       "title": "Gréckokatolícka farnosť Zvolen -",
-      "textHash": "a46e517d1aceb48751bd566c429f95c894e1ba30f4c852a8521020af6bedf0b4",
-      "fingerprint": "5a1142918cf7870c936f08aa210c8999bb311c00aebb67465b6367ef13123737",
-      "changedAt": "2026-12-27T13:40:37.118Z",
+      "textHash": "03d3ca1032090fa919cce19c517e79e3d3ea29ba90c5022b78b66caa3e705fe8",
+      "fingerprint": "f7a6c79d9716d51e441522de808f8743ccd1c3a6796dedd3c796740c7c0e52f0",
+      "changedAt": "2026-12-31T15:29:28.807Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Gréckokatolícka farnosť Zvolen s filialkou Žiar n. Hronom · Liturgický program – december 2026 · Jurisdikčné územie (okresy): Zvolen, Banská Štiavnica, Krupina, Veľký Krtíš, Žarnovica, Žiar nad Hronom · „Kliknite si na www.dobrodinec.online , vyberte si svoju farnosť Zvolen a nastavte si pravidelný dar. „Ďakujeme všetkým, ktorí podporujete našu farnosť a našu Cirkev. Ďakujeme za každý dar, službu aj modlitbu.“ · Dátum Čas Miesto sv. liturgie · Nedeľa · 27.12.2026 11:00 11.00 sv. liturgia – ZV Zámok · Svätý apoštol, prvomučeník a archidiakon Štefan · Nedeľa po Kristovom narodení – Pamiatka svätých a spravodlivých Jozefa Snúbenca, Dávida Kráľa a Jakuba, Božieho brata · Pondelok · 28.12.2026 10:00 sv. liturgia – CUP kaplnka vedľa Hotela Franko · Utorok · 29.12.2026 17:00 sv. liturgia – CUP kaplnka vedľa Hotela Franko · Streda · 30.12.2026 10:00 sv. liturgia – CUP kaplnka vedľa Hotela Franko",
       "documents": [
@@ -174,14 +174,6 @@
           "hash": "2592f776f1dac227ace53f9f46b0d82d8e7bee277d04b40d49179e70129c85a0",
           "bytes": 2359088,
           "changedAt": "2026-06-12T18:21:56.006Z"
-        },
-        {
-          "url": "https://www.grkatzv.sk/wp-content/uploads/2026/11/image-1.png",
-          "type": "image",
-          "label": "image-1.png",
-          "hash": "73b9af9026403c85de3b9303b9b7b0c152cf731a7bf4c5b1230cc00a14651253",
-          "bytes": 2183305,
-          "changedAt": "2026-11-27T22:08:02.050Z"
         },
         {
           "url": "https://www.grkatzv.sk/wp-content/uploads/2026/05/image-1024x441.jpg",
