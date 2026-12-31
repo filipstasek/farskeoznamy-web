@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:29:28.807Z",
+  "generatedAt": "2026-12-31T21:58:46.800Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
@@ -125,11 +125,11 @@
       "ok": true,
       "error": null,
       "title": "Rozpis sv. omší a spovedania - Farnosť Zvolen-Západ - Dominikáni Zvolen",
-      "textHash": "ec59ac21da74270b30826c2d0ab9751b2f182bb74851647ccd19d88bc9d0f38d",
-      "fingerprint": "1781e225ac7fdb45c9e6d8f29678279e2a2b1c8887611fe7f5f4a17f587f2918",
-      "changedAt": "2026-12-29T13:44:25.913Z",
+      "textHash": "fe2d08df911c2733169a468cbf6b8512fb9efed86053b712299ff4641fdebca4",
+      "fingerprint": "0d64a682b6ccc46682d2ac6f70a5fc327c79f0495e602ce59ebffd64cfdc66ca",
+      "changedAt": "2026-12-31T21:58:46.800Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Novoročný koncert SolCanto · Srdečne vás pozývame začať nový rok kultúrnym osviežením v podobe koncertu ansámblu SolCanto, ktorý sa uskutoční v nedeľu 3. januára 2027 o 16:00 hod. v našom Kostole sv. Dominika vo Zvolene na Západe.",
+      "excerpt": "Farské oznamy, rozpis sv. omší a spovedania · Loading... · Taking too long? · Reload document · | Open in new tab · Stiahnuť · Aktuálne · Pozývame vás · Ďakovný list bratov dominikánov našim dobrodincom · Milí naši priatelia a dobrodinci, je tu záver kalendárneho roka a je dobré obzrieť sa na dôležité okamihy s vďačnosťou Bohu i Vám. Aby sme si v behu dní a týždňov, ktoré sa rytmicky striedajú, uvedomili okamihy milosti, ku ktorým je dobré sa vrátiť a v uchovať ich...",
       "documents": [
         {
           "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/Sv.-Rodina.pdf",
@@ -140,12 +140,12 @@
           "changedAt": "2026-12-29T13:44:25.913Z"
         },
         {
-          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/Novorocny-koncert-2027-Zvolen-Zapad-400x250.png",
+          "url": "https://farnostzvolenzapad.sk/wp-content/uploads/2026/12/image-30f7450b-400x250.png",
           "type": "image",
-          "label": "Novorocny-koncert-2027-Zvolen-Zapad-400x250.png",
-          "hash": "c915af1657f15e1812450942794da9a46d780bb155e7c4868de960b3d076a868",
-          "bytes": 73777,
-          "changedAt": "2026-12-26T23:47:40.916Z"
+          "label": "image-30f7450b-400x250.png",
+          "hash": "cb9ccc3ee5620a676e53603269ef6c3f147820f74b5a819e4a0370ef0b2b656f",
+          "bytes": 112434,
+          "changedAt": "2026-12-31T21:58:46.800Z"
         }
       ]
     },
@@ -153,9 +153,9 @@
       "ok": true,
       "error": null,
       "title": "Gréckokatolícka farnosť Zvolen -",
-      "textHash": "03d3ca1032090fa919cce19c517e79e3d3ea29ba90c5022b78b66caa3e705fe8",
-      "fingerprint": "f7a6c79d9716d51e441522de808f8743ccd1c3a6796dedd3c796740c7c0e52f0",
-      "changedAt": "2026-12-31T15:29:28.807Z",
+      "textHash": "4dea7fdbb390cd4b64dfd49b6d67183681f03e0cf02ef06ba3b3592f9f0b501f",
+      "fingerprint": "4578c50fef0f809ef9c717d9b63933eaba999543170f790a00b1c463a1b58087",
+      "changedAt": "2026-12-31T21:58:46.800Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Gréckokatolícka farnosť Zvolen s filialkou Žiar n. Hronom · Liturgický program – december 2026 · Jurisdikčné územie (okresy): Zvolen, Banská Štiavnica, Krupina, Veľký Krtíš, Žarnovica, Žiar nad Hronom · „Kliknite si na www.dobrodinec.online , vyberte si svoju farnosť Zvolen a nastavte si pravidelný dar. „Ďakujeme všetkým, ktorí podporujete našu farnosť a našu Cirkev. Ďakujeme za každý dar, službu aj modlitbu.“ · Dátum Čas Miesto sv. liturgie · Nedeľa · 27.12.2026 11:00 11.00 sv. liturgia – ZV Zámok · Svätý apoštol, prvomučeník a archidiakon Štefan · Nedeľa po Kristovom narodení – Pamiatka svätých a spravodlivých Jozefa Snúbenca, Dávida Kráľa a Jakuba, Božieho brata · Pondelok · 28.12.2026 10:00 sv. liturgia – CUP kaplnka vedľa Hotela Franko · Utorok · 29.12.2026 17:00 sv. liturgia – CUP kaplnka vedľa Hotela Franko · Streda · 30.12.2026 10:00 sv. liturgia – CUP kaplnka vedľa Hotela Franko",
       "documents": [
