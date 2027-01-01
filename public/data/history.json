@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "at": "2027-01-01T11:28:41.452Z",
+      "parishId": "zvolen-sekier",
+      "kind": "update",
+      "summary": "aktualizovaný text oznamov; nový dokument: 27122026.jpg; nový dokument: 20122026.jpg; nový dokument: 13122026.jpg; nový dokument: 06122026.jpg; nový dokument: 29112026.jpg"
+    },
+    {
       "at": "2027-01-01T02:54:48.942Z",
       "parishId": "zvolen-mesto",
       "kind": "update",
@@ -1793,12 +1799,6 @@
       "parishId": "cup-zvolen",
       "kind": "error",
       "summary": "stránka prestala byť dostupná"
-    },
-    {
-      "at": "2026-06-23T08:40:12.147Z",
-      "parishId": "zvolen-mesto",
-      "kind": "update",
-      "summary": "aktualizovaný text oznamov"
     }
   ]
 }
