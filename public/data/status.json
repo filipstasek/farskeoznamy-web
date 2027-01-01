@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T21:58:46.800Z",
+  "generatedAt": "2027-01-01T02:54:48.942Z",
   "parishes": {
     "zvolen-mesto": {
       "ok": true,
       "error": null,
       "title": "Farské oznamy | Farnosť Zvolen – mesto",
-      "textHash": "a0cc5296b9a0f9e7755af5f76045ef7d345bdf33cb6a538884ec4dfcddfc2c7e",
-      "fingerprint": "ce8b183e4a999f60ff58d7cb192c87e91dd4819a1095975b7fd8612f81d1560e",
-      "changedAt": "2026-12-30T23:48:30.447Z",
+      "textHash": "67ac4bb8aef58f54f5f90062f3d7f900a0833c614f4a0284cfd2178e060d0112",
+      "fingerprint": "9920bc2ae5fd2c73a5efbf9b4a3e1709babb1e896ac7dae6337853757631e5ef",
+      "changedAt": "2027-01-01T02:54:48.942Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
       "excerpt": "Farské oznamy · Sväté omše, úmysly a aktuálne oznamy na jednom mieste. · Rozpis svätých omší · 27. decembra 2026 – 3. januára 2027 · Rozbaliť celý týždeň · 27 dec nedeľa Svätej rodiny – Ježiša, Márie a Jozefa Sviatok · 07:00 + Július Húska · Kaniansky · 08:45 Lieskovec · Za BP pre rod. Ivana a Marty, Jána a Terézie · Líška · 09:00 Za farnosť · Kraus · 10:30 Detská · + Milan Drugda – 1. výročie · Líška · 19:00 Mládežnícka · + Magdaléna a Peter Kurejcoví a synovia · Jombík · 28 dec pondelok Svätých Neviniatok, mučeníkov Sviatok · 06:30 Poďakovanie za 52 r. manželstva · Líška · 12:00 + Michal Boďa, rodičia a svokrovci · Kaniansky · 18:00 Za zdravie a BP a dary DS pre Timku, Gabriela, Milana a Margarétku · Jombík · 29 dec utorok Piaty deň v oktáve narodenia Pána · 06:30 + mama Marta, starí rodičia Mária a Anton · Líška · 12:00 + Pavol Lihosit, Rozália Kozová a pravnúčik Riško · Kaniansky · 1",
       "documents": [
@@ -41,11 +41,11 @@
       "ok": true,
       "error": null,
       "title": "Farnosť Božského srdca Ježišovho – Farské oznamy",
-      "textHash": "a1cc6a0711a5b64932d0aa173857cb3b62deadc605eda60e90a3c0d1dd1a25a3",
-      "fingerprint": "cd3f1283fa4844cb5f3d9d8859428620e063f2c393e03bb47228ce371b578bbb",
-      "changedAt": "2026-12-26T23:47:40.916Z",
+      "textHash": "b0ae4055300ed7ad3907056030e5d5b98afd6b1517b2d42c42be4e962163aebd",
+      "fingerprint": "2cf2b54b37a9bf98cbb66b6f93e161e1fd4f962f3cac7da4a49e4e28b6f22942",
+      "changedAt": "2027-01-01T02:54:48.942Z",
       "firstSeenAt": "2026-06-12T18:21:56.006Z",
-      "excerpt": "Príležitostné oznamy · Pozvánka na 18. ročník Farského plesu · Zverejnené 24.12.2026. · Aktuálne farské oznamy · Archív farských oznamov · Svätej rodiny Ježiša, Márie a Jozefa (27. 12. 2026) · 4. adventná nedeľa (20. 12. 2026) · 3. adventná nedeľa (13. 12. 2026) · 2. adventná nedeľa (06. 12. 2026) · 1. adventná nedeľa (29. 11. 2026) · Ďalší obsah · Liturgia dňa · Pastierske listy · Správy TkKBS · (roluj ponad správy pre zobrazenie ďalších správ) · Katolícke médiá · Rádio LUMEN · Rádio MÁRIA · Televízia LUX · Katechézy pp. Leva XIV. · Vatikánsky rozhlas · Dnešné vysielanie · Včerajšie vysielanie · 1 · 2 · 3",
+      "excerpt": "Príležitostné oznamy · Pozvánka na 18. ročník Farského plesu · Zverejnené 24.12.2026. · Aktuálne farské oznamy · Archív farských oznamov · Ďalší obsah · Liturgia dňa · Pastierske listy · Správy TkKBS · (roluj ponad správy pre zobrazenie ďalších správ) · Katolícke médiá · Rádio LUMEN · Rádio MÁRIA · Televízia LUX · Katechézy pp. Leva XIV. · Vatikánsky rozhlas · Dnešné vysielanie · Včerajšie vysielanie · 1 · 2 · 3",
       "documents": [
         {
           "url": "https://www.farasekier.sk/userfiles/downloads/bb-250-konferencia-program.pdf",
@@ -69,46 +69,6 @@
           "label": "ples2027.jpg",
           "hash": "101a0451c782d30282d7160bf94e57ed175790b9d51ad78c33e20054a3b8b249",
           "bytes": 254419,
-          "changedAt": "2026-12-24T18:58:47.513Z"
-        },
-        {
-          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/27122026.jpg",
-          "type": "image",
-          "label": "27122026.jpg",
-          "hash": "c71a18f2d5180d08bf81dd9d203b5f7de97e42be1e3f4bd61309a7988213ecd3",
-          "bytes": 1024001,
-          "changedAt": "2026-12-26T23:47:40.916Z"
-        },
-        {
-          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/20122026.jpg",
-          "type": "image",
-          "label": "20122026.jpg",
-          "hash": "a76158962896d899e0a640d5579cefe3384aac4c4f44664acdcc9a72b06ebc6f",
-          "bytes": 1428585,
-          "changedAt": "2026-12-20T01:12:52.012Z"
-        },
-        {
-          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/13122026.jpg",
-          "type": "image",
-          "label": "13122026.jpg",
-          "hash": "503c02b73703476db372006bf327027af0a1f8728d46243abf2dfb91afcf2191",
-          "bytes": 1017254,
-          "changedAt": "2026-12-24T18:58:47.513Z"
-        },
-        {
-          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/06122026.jpg",
-          "type": "image",
-          "label": "06122026.jpg",
-          "hash": "38b30925c47cec2a565c9cc6a4c31d4baa0bf0f0cad830cddd3226f89892c381",
-          "bytes": 1916518,
-          "changedAt": "2026-12-24T18:58:47.513Z"
-        },
-        {
-          "url": "https://www.farasekier.sk/userfiles/downloads/oznamy/29112026.jpg",
-          "type": "image",
-          "label": "29112026.jpg",
-          "hash": "60ce43aa9421a8b0540843f94bc0e03967994f34658ba5cbb35d8a5af06c5c7f",
-          "bytes": 1152394,
           "changedAt": "2026-12-24T18:58:47.513Z"
         },
         {

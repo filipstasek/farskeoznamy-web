@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "at": "2027-01-01T02:54:48.942Z",
+      "parishId": "zvolen-mesto",
+      "kind": "update",
+      "summary": "aktualizovaný text oznamov"
+    },
+    {
+      "at": "2027-01-01T02:54:48.942Z",
+      "parishId": "zvolen-sekier",
+      "kind": "update",
+      "summary": "aktualizovaný text oznamov; odstránený dokument: 27122026.jpg; odstránený dokument: 20122026.jpg; odstránený dokument: 13122026.jpg; odstránený dokument: 06122026.jpg; odstránený dokument: 29112026.jpg"
+    },
+    {
       "at": "2026-12-31T21:58:46.800Z",
       "parishId": "zvolen-zapad",
       "kind": "update",
@@ -1787,18 +1799,6 @@
       "parishId": "zvolen-mesto",
       "kind": "update",
       "summary": "aktualizovaný text oznamov"
-    },
-    {
-      "at": "2026-06-23T08:40:12.147Z",
-      "parishId": "zvolen-zapad",
-      "kind": "update",
-      "summary": "aktualizovaný text oznamov; nový dokument: Denny-farsky-tabor-2026-small-400x250.jpg; odstránený dokument: Koncorocna-zmrzlina-Zvolen-Zapad-400x250.jpg"
-    },
-    {
-      "at": "2026-06-22T07:45:03.245Z",
-      "parishId": "zvolen-zapad",
-      "kind": "update",
-      "summary": "nový dokument: 12.-cezrocna-2026-A.pdf; odstránený dokument: 11.-nedela-document.pdf"
     }
   ]
 }
