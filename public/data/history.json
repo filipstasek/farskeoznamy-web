@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "at": "2027-01-02T01:20:05.385Z",
+      "parishId": "zvolen-mesto",
+      "kind": "update",
+      "summary": "aktualizovaný text oznamov"
+    },
+    {
       "at": "2027-01-01T11:28:41.452Z",
       "parishId": "zvolen-sekier",
       "kind": "update",
@@ -1791,12 +1797,6 @@
     {
       "at": "2026-06-27T11:07:57.125Z",
       "parishId": "grkat-zvolen",
-      "kind": "error",
-      "summary": "stránka prestala byť dostupná"
-    },
-    {
-      "at": "2026-06-27T11:07:57.125Z",
-      "parishId": "cup-zvolen",
       "kind": "error",
       "summary": "stránka prestala byť dostupná"
     }
